@@ -2,8 +2,6 @@
 
 PhD researcher in Applied AI at the University of Leeds (School of Computer Science). I build generative deep-learning models that create 3D porous structures of rock and biological tissue from 2D images, with control over physical properties such as porosity and fibre alignment.
 
-Before my PhD I worked for nine years in the energy industry, most recently as a petrophysicist, where I led the development of my company's first machine-learning tool.
-
 ## Main projects
 
 | Project | What it does | Paper | Trained model |
