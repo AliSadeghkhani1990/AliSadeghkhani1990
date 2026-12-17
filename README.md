@@ -1,4 +1,4 @@
-# Ali Sadeghkhani
+# Hi, I'm Ali
 
 PhD researcher in Applied AI at the University of Leeds (School of Computer Science). I build generative deep-learning models that create 3D porous structures of rock and biological tissue from 2D images, with control over physical properties such as porosity and fibre alignment.
 
